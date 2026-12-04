@@ -35,6 +35,8 @@ class ComponentBuilder(ABC):
         output_nodes: list[hou.LopNode] = []
         geo_tail: hou.LopNode | None = None
         material_tail: hou.LopNode | None = None
+        geometry_layer_node: hou.LopNode | None = None
+        material_layer_node: hou.LopNode | None = None
 
         # Geometry Stream
         if component.geometry is not None:
@@ -120,11 +122,23 @@ class ComponentBuilder(ABC):
         for index, node in enumerate(output_nodes):
             node.setPosition(hou.Vector2(0, -index))
 
+        for node in output_nodes:
+            node.move(hou.Vector2(0, -1))
+
+        # Extra gap above the output
+        output_node.move(hou.Vector2(0, -1))
+
         for index, node in enumerate(geo_nodes):
             node.setPosition(hou.Vector2(0, len(geo_nodes) - index))
 
         for index, node in enumerate(material_nodes):
             node.setPosition(hou.Vector2(3, len(material_nodes) - index))
+
+        if geometry_layer_node is not None:
+            geometry_layer_node.move(hou.Vector2(0, -1))
+
+        if material_layer_node is not None:
+            material_layer_node.move(hou.Vector2(0, -1))
 
         all_nodes = geo_nodes + material_nodes + output_nodes
 

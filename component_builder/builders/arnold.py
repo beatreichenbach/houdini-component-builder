@@ -140,6 +140,7 @@ class ArnoldComponentBuilder(base.ComponentBuilder):
 
         return builder
 
+
 def create_image(
     parent: hou.VopNode,
     name: str | None = None,
