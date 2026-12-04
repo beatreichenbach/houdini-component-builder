@@ -2,6 +2,27 @@
 
 <!-- version list -->
 
+## v0.3.2 (2026-12-03)
+
+### Bug Fixes
+
+- **builder**: Adjust component output and layer spacing
+  ([`7d15fcd`](https://github.com/beatreichenbach/houdini-component-builder/commit/7d15fcd713f8a19eb33d64e0858b3dbb7d1040a0))
+
+- **color-space**: Resolve names from active ocio config
+  ([`60a96d5`](https://github.com/beatreichenbach/houdini-component-builder/commit/60a96d5a72a5987072ed54120d720aaf925bd340))
+
+### Build System
+
+- Add ocio type stubs and ignore ide files
+  ([`b2b5579`](https://github.com/beatreichenbach/houdini-component-builder/commit/b2b557917c605b02de863b8add6f25fa8fcb08bb))
+
+### Documentation
+
+- Document color spaces and contributing workflow
+  ([`9bc9705`](https://github.com/beatreichenbach/houdini-component-builder/commit/9bc97050a731c2e902abcc5521b903d8d5f47c42))
+
+
 ## v0.3.1 (2026-11-23)
 
 ### Bug Fixes
